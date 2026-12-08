@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ladders-timer-v1';
+const CACHE_NAME = 'ladders-timer-v2';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
